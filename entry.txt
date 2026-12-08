@@ -1,0 +1,1 @@
+0-2s: 06:00 alarm, wallet $0->$X; 'My AI farmed a testnet while I slept.' Caps: word-by-word bold, yellow $/nums, bottom. 2-9s: 02:00/03:30/05:00 1 line each; 9-20s failure, re-hook 'but then'; 20-30s balance + tomorrow Q. ChatGPT/11Labs/CapCut 9:16/30fps. Same alarm/yellow/Q.
